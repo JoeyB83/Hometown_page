@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    text-align: center;
+}
+
+#hero {
+    color: white;    
+    background-image: url("Images/SM_panoramica.jpg");
+    background-size: cover;
+    background-position: center;   
+    padding: 50px 0 50px 0;
+    min-height: 35vh;
+    background-attachment: fixed;
+}
+
+h1 {
+    background-color: blue;
+    display: table;
+    margin: 0 auto;
+    padding: 5px 10px 5px 10px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    background-color: pink;
+    display: table;
+    margin: 0 auto;
+    padding: 5px 10px 5px 10px;
+}
+
+#activities {
+    display: flex;
+    justify-content: space-around;
+}
+
+.poi {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.act {
+    text-align: center;
+    width: 200px;
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    width: 400px;    
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    text-shadow: 0 0 3px #751207;
+    background: #7f7b82;    
+    border-bottom: 6px solid #172121;
+    border-right: 6px solid #172121;
+    border-radius: 5px;    
+}
